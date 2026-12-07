@@ -1,6 +1,6 @@
 ---
 title: "WhiteMatter 읽기: 층과 층을 잇는 KV 소스 믹싱"
-date: 2026-12-08 07:30:00 +0900
+date: 2026-12-08 07:00:00 +0900
 categories: [AI, 논문 읽기]
 tags: [transformer, kv-cache, whitematter, arxiv, llm-architecture]
 math: true

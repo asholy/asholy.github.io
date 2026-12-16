@@ -1,6 +1,6 @@
 ---
 title: "154M이 8B를 넘었다 — 2026 임베딩 논문과 한국어 모델 지도"
-date: 2026-12-17 00:40:00 +0900
+date: 2026-12-17 00:20:00 +0900
 categories: [AI, RAG]
 tags: [임베딩, RAG, 한국어 검색, KURE, MTEB, 양자화, ColBERT]
 image:
